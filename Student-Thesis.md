@@ -1,3 +1,6 @@
+This page contains ideas for students thesis.
+There is no Bachelor and Master thesis category, although not all topics are suitable for both variants in the form described below.
+
 ## Python RDF Library
 [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is a standard data model.
 RDF model can be stored in number of formats including [Turtle](https://www.w3.org/TR/turtle/), [Json-LD](https://json-ld.org/spec/latest/json-ld-rdf/), [Trig](https://www.w3.org/TR/trig/) or [N-Quads](https://www.w3.org/TR/n-quads/).
