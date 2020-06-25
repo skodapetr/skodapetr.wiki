@@ -9,7 +9,7 @@ def create_country_adjectives():
     """
     countries = {}
 ```
-[source](https://gitlab.com/gajdusep/spotifygraph/-/blob/master/spotifygraph/apps/graphapp/src/graph_debug.py)
+[source](https://gitlab.com/gajdusep/spotifygraph/-/blob/master/spotifygraph/apps/graphapp/src/graph_debug.py#L87)
 
 Why is this line there, can it be safely deleted?
 Do not keep commented code in your codebase.
