@@ -1,5 +1,5 @@
 This page contains ideas for students thesis.
-There is no Bachelor and Master thesis category, although not all topics are suitable for both variants in the form described below.
+There is no strcit Bachelor and Master thesis category, although not all topics are suitable for both variants in the form described below.
 
 ## Python RDF Library
 [Resource Description Framework](https://www.w3.org/RDF/) (RDF) is a standard data model.
@@ -13,8 +13,10 @@ Another issue is that many libraries, e.g. [rdflib](https://github.com/RDFLib/rd
 
 The aim is to design and implement a library that would provide Python developers easy access to the RDF data stored in selected formats. The library may provide event-based API (similar to [use of SAX](https://docs.oracle.com/javase/tutorial/jaxp/sax/parsing.html) API) or some higher-level access after indexing the file. The library must be able to handle large RDF files.
 
+## Graph-based molecular similarity
+[Molecular similarity](http://infochim.u-strasbg.fr/CS3_2014/Slides/CS3_2014_Willett.pdf) is one of the cornerstones of chemical-informatics and as such is heavily used in the drug discovery process. Molecular fingerprints are a state-of-the-art method of molecular similarity. The molecular fingerprints consider a molecule to be a graph and represent it using sub-graphs. The sub-graphs are hashed into a bitstring creating the final fingerprint representation. However, such representation is [hard to interpret](10.2174/1386207318666150305151420) by the domain expert. In addition, molecular fingerprints may [fail to capture](https://doi.org/10.1016/j.yrtph.2018.11.002) the significance of small changes in the molecule structure. A possible solution is to use a list of changes in reference to a known active molecule. Multiple lists may be aggregated and used to represent active molecules. On top of that, we can build a statistical model to examine the importance and meaning of the changes. By doing so we would effectively create a (quantitative) structure-activity relationship like-model, that can be used to explain the molecular similarity of active molecules. 
 
-
+The aim is to design and implement a web-based application, that would allow a user to create and analyze the above-described similarity model.
 
 
 
