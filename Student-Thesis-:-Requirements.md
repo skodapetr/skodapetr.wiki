@@ -118,5 +118,5 @@ Současně je zde možné podat vysvětlení toho proč se případně něco nep
 Shrnutí přínosů celé práce a nastínění možného dalšího vývoje.
 
 # Software
-Kód by měl splňovat jistou [úroveň kvality](/How-Not-To-Code).
+Kód by měl splňovat jistou [úroveň kvality](./How-Not-To-Code).
 
